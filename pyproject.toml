@@ -1,0 +1,19 @@
+[project]
+name = "notion-cli"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "felixcao",email = "felixcao37@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "typer (>=0.21.1,<0.22.0)"
+]
+
+[tool.poetry]
+packages = [{include = "notion_cli", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
